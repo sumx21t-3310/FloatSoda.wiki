@@ -168,5 +168,5 @@ OpenVR.Overlay.SetOverlayTransformAbsolute(handle, origin, ref hmd);
 
 ## 関連ページ
 
-- [GettingStarted](GettingStarted) — オーバーレイ作成の高レベル API(`CreateDashboardOverlay` など)
+- [GettingStarted](GettingStarted) — オーバーレイ作成の高レベル API(`CreateWindow` と `DashboardWindow` など)
 - [Architecture](Architecture) — オーバーレイテクスチャへのレンダリング経路
