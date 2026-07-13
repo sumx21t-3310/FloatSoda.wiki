@@ -6,6 +6,7 @@
 - [[Architecture]]
 - [[BuildPipeline]]
 - [[GettingStarted]]
+- [[Localization]]
 - [[OVRIntegration]]
 - [[RenderObjects]]
 - [[TargetUsers]]
