@@ -10,6 +10,7 @@
 
 | ページ | 内容 | 対象読者 |
 |---|---|---|
+| [TargetUsers](TargetUsers) | FloatSoda が想定する3タイプの作り手と読み進め方 | 利用者 |
 | [GettingStarted](GettingStarted) | 環境構築・サンプル実行・最初のアプリ作成 | 利用者 |
 | [Architecture](Architecture) | アセンブリ構成・ツリー構造・スレッドモデル | 利用者 / コントリビュータ |
 | [WidgetSystem](WidgetSystem) | Widget / Element システムと組み込みウィジェット一覧 | 利用者 |
@@ -21,6 +22,8 @@
 | [APIDesign](APIDesign) | API 設計規約(コンポーネント設計・命名・イミュータビリティ) | コントリビュータ |
 
 ## どこから読むか
+
+自分がどのタイプの作り手かを [TargetUsers](TargetUsers) で確認すると、最短の読み進め方がわかります。
 
 - **FloatSoda でオーバーレイを作りたい** → [GettingStarted](GettingStarted) → [WidgetSystem](WidgetSystem) → [OVRIntegration](OVRIntegration)
 - **フレームワークの内部を理解したい / コントリビュートしたい** → [Architecture](Architecture) → [BuildPipeline](BuildPipeline) → [RenderObjects](RenderObjects) → [APIDesign](APIDesign)
