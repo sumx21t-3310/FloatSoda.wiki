@@ -70,6 +70,8 @@ RenderObject は Flutter と同様に **変更があった部分だけを再レ�
 
 いずれの場合も `RenderPipeline.RequestVisualUpdate()` が呼ばれ、`WidgetBinding` に「このフレームは描画が必要」と通知されます。変更がないフレームではレイアウトもペイントも実行されません。
 
+> **Semantics 系の dirty フラグは持ちません:** Flutter の `markNeedsSemanticsUpdate()` に相当する API は FloatSoda では実装していません。理由は [APIDesign § 実装しない API — Semantics](APIDesign#実装しない-api--semantics-アクセシビリティツリー) を参照してください。Flutter 本家から RenderObject を移植する際も、semantics 関連のフックは削除します。
+
 ---
 
 ## PaintingContext とレイヤーツリー

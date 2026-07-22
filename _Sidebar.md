@@ -5,6 +5,7 @@
 - [[Animation]]
 - [[Architecture]]
 - [[BuildPipeline]]
+- [[DocumentationComments]]
 - [[GettingStarted]]
 - [[Input]]
 - [[Localization]]

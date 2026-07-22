@@ -21,6 +21,7 @@
 | [OVRIntegration](OVRIntegration) | OpenVR ラッパー・オーバーレイ種別・イベント処理 | 利用者 / コントリビュータ |
 | [Input](Input) | アクション入力(コントローラーのボタン・トリガー・スティック) | 利用者 |
 | [APIDesign](APIDesign) | API 設計規約(コンポーネント設計・命名・イミュータビリティ) | コントリビュータ |
+| [DocumentationComments](DocumentationComments) | ドキュメントコメント規約(適用範囲・契約・副作用の明記) | コントリビュータ |
 | [Localization](Localization) | ローカライゼーション方針(日本語デフォルト・resx・サテライトXML) | コントリビュータ |
 
 ## どこから読むか
@@ -28,7 +29,7 @@
 自分がどのタイプの作り手かを [TargetUsers](TargetUsers) で確認すると、最短の読み進め方がわかります。
 
 - **FloatSoda でオーバーレイを作りたい** → [GettingStarted](GettingStarted) → [WidgetSystem](WidgetSystem) → [OVRIntegration](OVRIntegration)
-- **フレームワークの内部を理解したい / コントリビュートしたい** → [Architecture](Architecture) → [BuildPipeline](BuildPipeline) → [RenderObjects](RenderObjects) → [APIDesign](APIDesign)
+- **フレームワークの内部を理解したい / コントリビュートしたい** → [Architecture](Architecture) → [BuildPipeline](BuildPipeline) → [RenderObjects](RenderObjects) → [APIDesign](APIDesign) → [DocumentationComments](DocumentationComments)
 
 ---
 
