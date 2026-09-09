@@ -12,5 +12,6 @@
 - [[OVRIntegration]]
 - [[RenderObjects]]
 - [[TargetUsers]]
+- [[TestStrategy]]
 - [[UILayering]]
 - [[WidgetSystem]]

@@ -21,6 +21,7 @@
 | [APIDesign](APIDesign) | API 設計規約(コンポーネント設計・命名・イミュータビリティ) | コントリビュータ |
 | [DocumentationComments](DocumentationComments) | ドキュメントコメント規約(適用範囲・契約・副作用の明記) | コントリビュータ |
 | [Localization](Localization) | ローカライゼーション方針(日本語デフォルト・resx・サテライトXML) | コントリビュータ |
+| [TestStrategy](TestStrategy) | テスト戦略(範囲 × 目的 × オラクルの3軸・現在の配置・既知の穴) | コントリビュータ |
 
 ## どこから読むか
 
