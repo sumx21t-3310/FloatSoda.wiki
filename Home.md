@@ -20,6 +20,7 @@
 | [Input](Input) | アクション入力(コントローラーのボタン・トリガー・スティック) | 利用者 |
 | [APIDesign](APIDesign) | API 設計規約(コンポーネント設計・命名・イミュータビリティ) | コントリビュータ |
 | [DocumentationComments](DocumentationComments) | ドキュメントコメント規約(適用範囲・契約・副作用の明記) | コントリビュータ |
+| [WritingDocumentation](WritingDocumentation) | ドキュメント執筆ガイド(どこに書くか・正典の対応表・変更時に更新する文書) | コントリビュータ |
 | [Localization](Localization) | ローカライゼーション方針(日本語デフォルト・resx・サテライトXML) | コントリビュータ |
 | [TestStrategy](TestStrategy) | テスト戦略(範囲 × 目的 × オラクルの3軸・現在の配置・既知の穴) | コントリビュータ |
 
@@ -28,7 +29,7 @@
 自分がどのタイプの作り手かを [TargetUsers](TargetUsers) で確認すると、最短の読み進め方がわかります。
 
 - **FloatSoda でオーバーレイを作りたい** → [GettingStarted](GettingStarted) → [WidgetSystem](WidgetSystem) → [OVRIntegration](OVRIntegration)
-- **フレームワークの内部を理解したい / コントリビュートしたい** → [Architecture](Architecture) → [BuildPipeline](BuildPipeline) → [RenderObjects](RenderObjects) → [APIDesign](APIDesign) → [DocumentationComments](DocumentationComments)
+- **フレームワークの内部を理解したい / コントリビュートしたい** → [Architecture](Architecture) → [BuildPipeline](BuildPipeline) → [RenderObjects](RenderObjects) → [APIDesign](APIDesign) → [DocumentationComments](DocumentationComments) → [WritingDocumentation](WritingDocumentation)
 
 ## 全体像: 三つのツリー
 
